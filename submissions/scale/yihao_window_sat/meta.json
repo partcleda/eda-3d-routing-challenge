@@ -1,0 +1,90 @@
+{
+  "author": "Yihao WANG",
+  "method": "Local SAT path reconfiguration with bounded delay transfers. Partition each driver-to-sink walk at a moving rectangular boundary, retain fragment endpoints, condition reachability on a delay budget and reserve cells by net. Accept an exchange only when weighted savings exceed the allowed losses. Rebuild rooted shortest-path trees and verify independently.",
+  "date": "2026-12-29",
+  "hardware": "AMD Ryzen 7 H 260, 32 GB RAM, CPU only",
+  "threads": 1,
+  "derived_from": {
+    "submission": "leonid-popryho",
+    "author": "Leonid Popryho",
+    "url": "https://github.com/partcleda/eda-3d-routing-challenge/pull/73",
+    "commit": "9998f8acc301e7eb8d0f704280aea7e643c74db0"
+  },
+  "source": "https://github.com/popryho/eda-3d-routing-challenge/tree/9998f8acc301e7eb8d0f704280aea7e643c74db0/submissions/scale/leonid-popryho",
+  "runtime_scope": "Per-case wall seconds for one producing run, from loading the instance and the credited starting route through the final checker and writing the solution. Separate cases may run concurrently. Excludes the upstream solver and unrelated attempts.",
+  "environment": "CPython 3.14.6, python-sat 1.9.dev28, CaDiCaL 1.9.5",
+  "cases": {
+    "case_01": {
+      "source_delay": 38942,
+      "delay": 38942,
+      "reduction": 0,
+      "source_sha256": "f00c7d515736a9b65a6be8ac48016f60270bebc6a5c25ed1e501617238353993",
+      "result_sha256": "462edcde98dc131c8219688a1c77433dcf5a27fc04aa997e2ea07ac5ea81d1da",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 10 13 --slack 2 --seed 19 --budget 2100 --jump 0 --max-windows 70 --offset 0"
+    },
+    "case_02": {
+      "source_delay": 44702,
+      "delay": 44702,
+      "reduction": 0,
+      "source_sha256": "8166b23b23f1d4edf70cdd4a0ebd24f4a8ad687c8480a35761204c4b57d3edcd",
+      "result_sha256": "ae94c197ee0c48e71eb551cbb18c0d63912a732b39ff19fc6096719eddb6d169",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 10 13 --slack 2 --seed 19 --budget 2100 --jump 0 --max-windows 70 --offset 0"
+    },
+    "case_03": {
+      "source_delay": 55908,
+      "delay": 55908,
+      "reduction": 0,
+      "source_sha256": "08cc2e72b6c822339889b4e4769d050424622a3f88de1fa3d33ace97548bf7b7",
+      "result_sha256": "ec224351644f030c30b6836acb0bbf5a2433195bc304f5368d641cd17359c962",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 10 13 --slack 2 --seed 19 --budget 2100 --jump 0 --max-windows 70 --offset 0"
+    },
+    "case_04": {
+      "source_delay": 56104,
+      "delay": 56104,
+      "reduction": 0,
+      "source_sha256": "dc7edde4381669869dfdf28d725b34c0922d0b5cfe90aa4987cf792a7553ac1b",
+      "result_sha256": "c4cebf8ad9c08d0ade4053fbf0f239ad2ee166f290c42b65f447d6df3cccd4e0",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 10 13 --slack 2 --seed 19 --budget 2100 --jump 0 --max-windows 70 --offset 0"
+    },
+    "case_05": {
+      "source_delay": 65389,
+      "delay": 65389,
+      "reduction": 0,
+      "source_sha256": "2d869b9ead912aad033a50691b2e7c57870eaf3e52dd5527918fdcaf5c447fb8",
+      "result_sha256": "a95afc7dee5da7c99d0f73e11ee4378b0ca5e6286aee6a52377c169c0c085ab9",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 10 13 --slack 2 --seed 19 --budget 2100 --jump 0 --max-windows 70 --offset 0"
+    },
+    "case_06": {
+      "source_delay": 77287,
+      "delay": 77287,
+      "reduction": 0,
+      "source_sha256": "8bbf57524ef6002a078085c4ccb4a7863ba20edb01b23c0709f26d2d96753c4c",
+      "result_sha256": "b6b58d21dbb6d82b544e47059a412659711de02ee17cb1903e070e3bf58b8231",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 10 13 --slack 2 --seed 19 --budget 2100 --jump 0 --max-windows 70 --offset 0"
+    },
+    "case_07": {
+      "source_delay": 85755,
+      "delay": 85755,
+      "reduction": 0,
+      "source_sha256": "96eb996f43e6ff040b5009bcacb1e32503d96aa6e55cd70a188cce82a1ae5025",
+      "result_sha256": "801bf1c0153ad940ea7ebbaf54a21e2cf83fb604d7b2887fce6eced8780ccc0d",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 10 13 --slack 2 --seed 19 --budget 2100 --jump 0 --max-windows 70 --offset 0"
+    },
+    "case_08": {
+      "source_delay": 106877,
+      "delay": 106875,
+      "reduction": 2,
+      "source_sha256": "51adfb9734fcabc43fa8b7e5bce0752cbd28864bbf075d78547218d9091434db",
+      "result_sha256": "6ee9d7417c9e273f74df001e9817d347341624fbadbc550c522ce34c84f34cb7",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 18 24 --slack 2 --seed 19 --budget 3700 --jump 0 --max-windows 75 --offset 0"
+    }
+  }
+}
