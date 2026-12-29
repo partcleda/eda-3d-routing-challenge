@@ -1,0 +1,99 @@
+{
+  "author": "Yihao WANG",
+  "method": "Local SAT path reconfiguration with bounded delay transfers. Partition each driver-to-sink walk at a moving rectangular boundary, retain fragment endpoints, condition reachability on a delay budget and reserve cells by net. Accept an exchange only when weighted savings exceed the allowed losses. Rebuild rooted shortest-path trees and verify independently.",
+  "date": "2026-12-29",
+  "hardware": "AMD Ryzen 7 H 260, 32 GB RAM, CPU only",
+  "threads": 1,
+  "derived_from": {
+    "submission": "leonid-popryho",
+    "author": "Leonid Popryho",
+    "url": "https://github.com/partcleda/eda-3d-routing-challenge/pull/73",
+    "commit": "9998f8acc301e7eb8d0f704280aea7e643c74db0"
+  },
+  "source": "https://github.com/popryho/eda-3d-routing-challenge/tree/9998f8acc301e7eb8d0f704280aea7e643c74db0/submissions/hard/leonid-popryho",
+  "runtime_scope": "Per-case wall seconds for one producing run, from loading the instance and the credited starting route through the final checker and writing the solution. Separate cases may run concurrently. Excludes the upstream solver and unrelated attempts.",
+  "environment": "CPython 3.14.6, python-sat 1.9.dev28, CaDiCaL 1.9.5",
+  "cases": {
+    "case_01": {
+      "source_delay": 8570,
+      "delay": 8570,
+      "reduction": 0,
+      "source_sha256": "fe24a76057308fc70e0ba97db9237af8f5c97d5b13431d56da7b3082c0ebd6d4",
+      "result_sha256": "0f698564cbc92e81ad926d1cb9fbc8374c51881775f88f4154740b04f4fe3bdf",
+      "solver_sha256": "bb83f5a340c14af45b49b66b562918a89b37881a2afa442d7a844fb963e641ef",
+      "search_options": "reach.py --widths 7 9 --slack 2 --seed 19 --budget 1300 --jump 0 --max-windows 0 --offset 0"
+    },
+    "case_02": {
+      "source_delay": 12752,
+      "delay": 12752,
+      "reduction": 0,
+      "source_sha256": "72c15c42865a3f09e7c7988293d9cec245961eb54e11dc361895f41fc2e25229",
+      "result_sha256": "f75773f5ad5a9bfd9214db6be83e59be2ccf91dd4c15dcd2961eb82f19b78d47",
+      "solver_sha256": "bb83f5a340c14af45b49b66b562918a89b37881a2afa442d7a844fb963e641ef",
+      "search_options": "reach.py --widths 7 9 --slack 2 --seed 19 --budget 1300 --jump 0 --max-windows 0 --offset 0"
+    },
+    "case_03": {
+      "source_delay": 10916,
+      "delay": 10916,
+      "reduction": 0,
+      "source_sha256": "c477474431ace42406237bd1b9d4a9087eafc6b4311e0b0c198bc929ba88a7e4",
+      "result_sha256": "020da9bb36f8d63d0d486b21c1b92643a9e57a930e4bef3712bc44d4dcaa052c",
+      "solver_sha256": "bb83f5a340c14af45b49b66b562918a89b37881a2afa442d7a844fb963e641ef",
+      "search_options": "reach.py --widths 7 9 --slack 2 --seed 19 --budget 1300 --jump 0 --max-windows 0 --offset 0"
+    },
+    "case_04": {
+      "source_delay": 12811,
+      "delay": 12811,
+      "reduction": 0,
+      "source_sha256": "68b48001ca9f0fd585f6040773e4a1e10185ab9ee42cfea3628eb10f40ddf7a3",
+      "result_sha256": "04681bc34eaed0abb36ede8810650640a275c7b434ba0fdab8419481b9b96a20",
+      "solver_sha256": "bb83f5a340c14af45b49b66b562918a89b37881a2afa442d7a844fb963e641ef",
+      "search_options": "reach.py --widths 7 9 --slack 2 --seed 19 --budget 1300 --jump 0 --max-windows 0 --offset 0"
+    },
+    "case_05": {
+      "source_delay": 14937,
+      "delay": 14937,
+      "reduction": 0,
+      "source_sha256": "851d1cee00a4a21261bdf5e054ce353d40d141a479c5c5bea359e609e6128eda",
+      "result_sha256": "bdde995755a5a27cf0fcf18585d704cd8ba2baf1adf8cc6809dab68b48f70490",
+      "solver_sha256": "bb83f5a340c14af45b49b66b562918a89b37881a2afa442d7a844fb963e641ef",
+      "search_options": "reach.py --widths 7 9 --slack 2 --seed 19 --budget 1300 --jump 0 --max-windows 0 --offset 0"
+    },
+    "case_06": {
+      "source_delay": 19292,
+      "delay": 19288,
+      "reduction": 4,
+      "source_sha256": "2202d812e4f8ff5f46456c7fcca4d66ff2913e935dd3bae35ba73997f8c2a440",
+      "result_sha256": "f8dea75618f1c78a79479f66fa89605c11ed19161d76463f031badeba2de64e2",
+      "solver_sha256": "be3bd1551fedb291233bd6bb4a977ee80ce415c88b6e20733263b70420a9a10e",
+      "search_options": "joint.py --widths 10 12 --slack 2 --seed 19 --budget 3500 --jump 0 --max-windows 0 --offset 0"
+    },
+    "case_07": {
+      "source_delay": 20771,
+      "delay": 20771,
+      "reduction": 0,
+      "source_sha256": "f544cf22e94d2d3968b6afbb8acf977a4c6c1ec57d74d287e0d78e0814494bb3",
+      "result_sha256": "52e2952a1dde447f2ca6d3e6279e1599aa8faf0f5441f9eb16249eea91a374b1",
+      "solver_sha256": "bb83f5a340c14af45b49b66b562918a89b37881a2afa442d7a844fb963e641ef",
+      "search_options": "reach.py --widths 7 9 --slack 2 --seed 19 --budget 1300 --jump 0 --max-windows 0 --offset 0"
+    },
+    "case_08": {
+      "source_delay": 20916,
+      "delay": 20916,
+      "reduction": 0,
+      "source_sha256": "75d07a9f13fd04d2da7771fcc4bca42d5e449a39623a00bb19ff208465d790e0",
+      "result_sha256": "64be2ed99a29c54eca568c3df92d6015e8d71ae71180eb55aeb6a77a0416aa0c",
+      "solver_sha256": "bb83f5a340c14af45b49b66b562918a89b37881a2afa442d7a844fb963e641ef",
+      "search_options": "reach.py --widths 7 9 --slack 2 --seed 19 --budget 1300 --jump 0 --max-windows 0 --offset 0"
+    },
+    "case_09": {
+      "source_delay": 21046,
+      "delay": 21046,
+      "reduction": 0,
+      "source_sha256": "61665c42677135e5bc47f0dafa37391c797fa3d61f7a9a8bc2a4a2d3f601b1be",
+      "result_sha256": "fc835a2fd4c1c8d045490b35e9883056254bf7b150bea57386b2e85688b6f8aa",
+      "solver_sha256": "bb83f5a340c14af45b49b66b562918a89b37881a2afa442d7a844fb963e641ef",
+      "search_options": "reach.py --widths 7 9 --slack 2 --seed 19 --budget 1300 --jump 0 --max-windows 0 --offset 0"
+    }
+  }
+}

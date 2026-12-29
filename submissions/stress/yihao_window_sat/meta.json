@@ -1,0 +1,27 @@
+{
+  "author": "Yihao WANG",
+  "method": "Local SAT path reconfiguration with bounded delay transfers. Partition each driver-to-sink walk at a moving rectangular boundary, retain fragment endpoints, condition reachability on a delay budget and reserve cells by net. Accept an exchange only when weighted savings exceed the allowed losses. Rebuild rooted shortest-path trees and verify independently.",
+  "date": "2026-12-29",
+  "hardware": "AMD Ryzen 7 H 260, 32 GB RAM, CPU only",
+  "threads": 1,
+  "derived_from": {
+    "submission": "leonid-popryho",
+    "author": "Leonid Popryho",
+    "url": "https://github.com/partcleda/eda-3d-routing-challenge/pull/73",
+    "commit": "9998f8acc301e7eb8d0f704280aea7e643c74db0"
+  },
+  "source": "https://github.com/popryho/eda-3d-routing-challenge/tree/9998f8acc301e7eb8d0f704280aea7e643c74db0/submissions/stress/leonid-popryho",
+  "runtime_scope": "Per-case wall seconds for one producing run, from loading the instance and the credited starting route through the final checker and writing the solution. Separate cases may run concurrently. Excludes the upstream solver and unrelated attempts.",
+  "environment": "CPython 3.14.6, python-sat 1.9.dev28, CaDiCaL 1.9.5",
+  "cases": {
+    "case_01": {
+      "source_delay": 1041474,
+      "delay": 1041472,
+      "reduction": 2,
+      "source_sha256": "31c34c8f29885281c66ccc2189cd65d2a3f9612f50c2aef05f1f2c08883b3215",
+      "result_sha256": "a2c113c8d9d0e07d9941e4a82f15fcc13b6963e711ba51bf2eb48aa9d8ec2d95",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 28 --slack 2 --seed 19 --budget 4500 --jump 4 --max-windows 210 --offset 2"
+    }
+  }
+}

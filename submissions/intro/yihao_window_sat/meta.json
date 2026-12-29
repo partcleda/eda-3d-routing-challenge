@@ -1,0 +1,198 @@
+{
+  "author": "Yihao WANG",
+  "method": "Local SAT path reconfiguration with bounded delay transfers. Partition each driver-to-sink walk at a moving rectangular boundary, retain fragment endpoints, condition reachability on a delay budget and reserve cells by net. Accept an exchange only when weighted savings exceed the allowed losses. Rebuild rooted shortest-path trees and verify independently.",
+  "date": "2026-12-29",
+  "hardware": "AMD Ryzen 7 H 260, 32 GB RAM, CPU only",
+  "threads": 1,
+  "derived_from": {
+    "submission": "leonid-popryho",
+    "author": "Leonid Popryho",
+    "url": "https://github.com/partcleda/eda-3d-routing-challenge/pull/73",
+    "commit": "9998f8acc301e7eb8d0f704280aea7e643c74db0"
+  },
+  "source": "https://github.com/popryho/eda-3d-routing-challenge/tree/9998f8acc301e7eb8d0f704280aea7e643c74db0/submissions/intro/leonid-popryho",
+  "runtime_scope": "Per-case wall seconds for one producing run, from loading the instance and the credited starting route through the final checker and writing the solution. Separate cases may run concurrently. Excludes the upstream solver and unrelated attempts.",
+  "environment": "CPython 3.14.6, python-sat 1.9.dev28, CaDiCaL 1.9.5",
+  "cases": {
+    "case_01": {
+      "source_delay": 206,
+      "delay": 206,
+      "reduction": 0,
+      "source_sha256": "96acaae504851bf419c9f5798944b67059acf6cd45454343de78207cfc2d8f7d",
+      "result_sha256": "6a279af73dc23117b46d44ac61759ce769a4057ec351b588d0ba795ae01788f7",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    },
+    "case_02": {
+      "source_delay": 1030,
+      "delay": 1030,
+      "reduction": 0,
+      "source_sha256": "4a704d740d35e92d022a00b131732934793b0ae32a66f0e74a78f4f67efea561",
+      "result_sha256": "4f3872dec7db89e350195bff3294480946b9f19d22f2958e4b02b6d0ba243224",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    },
+    "case_03": {
+      "source_delay": 1611,
+      "delay": 1611,
+      "reduction": 0,
+      "source_sha256": "6733e09b4c6a2472650fd759d0475fef970f8856c3f9ffb1ee5ea4362e9f186e",
+      "result_sha256": "2cac9e0d133dd039dbe1916e6aca0fa4808bcb84217e2391050d3e1c5677c57b",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    },
+    "case_04": {
+      "source_delay": 1980,
+      "delay": 1980,
+      "reduction": 0,
+      "source_sha256": "8ac9bb255b85d74ac97e14af85d7bc3663e8cd0d87c8e0c2b69e2c7174fdecb1",
+      "result_sha256": "5edfb4774df718a74c1916208cb1a37e3e4067f4ab7552fefda8700bf48e3e6d",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    },
+    "case_05": {
+      "source_delay": 3677,
+      "delay": 3677,
+      "reduction": 0,
+      "source_sha256": "4ef2c4cf073f9a85291242342adf9e41c582cc38ee121500f3942b0f2e291e4e",
+      "result_sha256": "52695a6c9826821085ea1b1d98ba05a2fb22b7acb69b7acce31a9b82300da172",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    },
+    "case_06": {
+      "source_delay": 5181,
+      "delay": 5181,
+      "reduction": 0,
+      "source_sha256": "9510fbbb90059cb7303e16f6f8bcfcbff0de943d33b1c25f9ef2fd12cb544e6c",
+      "result_sha256": "d955f2dd0489396d9601f80ae25a86a1061c98aa3c701afafc6c23a24f089371",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    },
+    "case_07": {
+      "source_delay": 5239,
+      "delay": 5239,
+      "reduction": 0,
+      "source_sha256": "462c8e4eaa07484407f039fdf206a23de4aba36b1116d20160ce83289a468071",
+      "result_sha256": "614a35b795fee26718317166ab6747ea45b5b1917d3d601300364a1b627ec87b",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    },
+    "case_08": {
+      "source_delay": 7445,
+      "delay": 7445,
+      "reduction": 0,
+      "source_sha256": "953c18fd99ca4b37e21de492bbf691f01d01e95d7974a7a54bb48d708357a292",
+      "result_sha256": "f7aa72353579b7041f6c863c6961c29b058b2cd9acdf511697d0b3965a7bdfbb",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    },
+    "case_09": {
+      "source_delay": 8130,
+      "delay": 8130,
+      "reduction": 0,
+      "source_sha256": "a98153c61f7aec01cfc5b5da3a4f317e809a2ad9d8aa39a90b9c0cf2ac762c62",
+      "result_sha256": "f64cfa8b7d5867edd5f4b0fbf11b06e681d43d1a4d3efc243588ac73ec72dd58",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    },
+    "case_10": {
+      "source_delay": 10473,
+      "delay": 10473,
+      "reduction": 0,
+      "source_sha256": "59f7b1f1870bc5fcfbc4da23bfa6be37474a07bc518b1470f7f20329bde4a6b8",
+      "result_sha256": "5cc52de68d571d9a724a893e8991aadf375868495a63b294e4910a1725e8a323",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    },
+    "case_11": {
+      "source_delay": 12152,
+      "delay": 12152,
+      "reduction": 0,
+      "source_sha256": "6c9534f63fd1a1c69b5064296f364bdaec7d386b5cf332d7b9b13e22b866e0a8",
+      "result_sha256": "7ff72ef4e90496bbc06ee092a20d976c349678f0be1e1571191ad59f37cbe090",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    },
+    "case_12": {
+      "source_delay": 16031,
+      "delay": 16031,
+      "reduction": 0,
+      "source_sha256": "3c40df4105c22cc6ef12fb1a06da5f85cc779d52c1b52e25a73ba7227139037b",
+      "result_sha256": "26ec97039a54038cfca628dded2fa4459ff165c4fbb95163f498bc109b88d2fd",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    },
+    "case_13": {
+      "source_delay": 19383,
+      "delay": 19383,
+      "reduction": 0,
+      "source_sha256": "4b89fedb8e75114b7ec7bcf306928c5a5b47b93072db1556bfd676612495bfb3",
+      "result_sha256": "3504ca30a1335211f5e822d61803af175ac7a24928f85c153f46f219a38e34bc",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    },
+    "case_14": {
+      "source_delay": 21063,
+      "delay": 21063,
+      "reduction": 0,
+      "source_sha256": "a81a4880fe1e7c66369273410c0ecb5f10a048e1fc66fcc6a2db8a258e5aab41",
+      "result_sha256": "ce9cc9148189cd76e750836b5c78eb9dbcb3d17c3f85609dbd30720455d35720",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    },
+    "case_15": {
+      "source_delay": 23642,
+      "delay": 23642,
+      "reduction": 0,
+      "source_sha256": "ccd8f165e5762ac92f4014eee2c025ba379cce1a6ef36276d63e381796261d94",
+      "result_sha256": "96bba9819da7a16e041a027c28c1ea739418c3df5cd1bab9639ef0321b527d40",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    },
+    "case_16": {
+      "source_delay": 32544,
+      "delay": 32538,
+      "reduction": 6,
+      "source_sha256": "f7aa2c12551a9c2a04341869f03b7244e74a6829df43c750ad826f6977e7d228",
+      "result_sha256": "fa8fb204c2352e3bbe67c1203bd410407a9115e47f20791af96e7d69eab68b80",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    },
+    "case_17": {
+      "source_delay": 41128,
+      "delay": 41126,
+      "reduction": 2,
+      "source_sha256": "8c3b8b52ac870091bf22f9e6a9b901408bf1949c9d99a25467da900df09ca09a",
+      "result_sha256": "c5431362ae7edd40e6c50cb4c9623a06548e0a0e020141ffa7258c2bf4e497cf",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    },
+    "case_18": {
+      "source_delay": 44109,
+      "delay": 44109,
+      "reduction": 0,
+      "source_sha256": "06ec67088de233ba5a00ae423237e1739e7cbc8c7682d8d6a053e2b39fe953bb",
+      "result_sha256": "643a17cec0c6c6309ae8de743df61b21493d183a4e9c808026288bac1d3c985c",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    },
+    "case_19": {
+      "source_delay": 39606,
+      "delay": 39606,
+      "reduction": 0,
+      "source_sha256": "8676c73906afe52cae3fefc05299d1982c2422768c2f596c0d1a942d951af054",
+      "result_sha256": "3351faeafa1a1dc84d348b9ca6a93329e252af051d048ea4b84e909a42806108",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    },
+    "case_20": {
+      "source_delay": 44252,
+      "delay": 44252,
+      "reduction": 0,
+      "source_sha256": "9ba5ff5ee24c744dcb3248af4dd4baa54fe0727497ac3e7b95a7b619307e0866",
+      "result_sha256": "64769c41f18cf6efc9aba06f6234a5d83ed3076deed71e3a0bb7f4783c6a8493",
+      "solver_sha256": "e13c78ea7fc9942f58e07b3db3239ef1915d2a7afc598ccf2446108103c4ef85",
+      "search_options": "focus.py --widths 12 17 --slack 2 --seed 19 --budget 3200 --jump 0 --max-windows 90 --offset 0"
+    }
+  }
+}
